@@ -1,4 +1,3 @@
-# secure-coding-assistant
 SECURE CODING ASSISTANT — INSTALLATION & STARTUP (WINDOWS)
 ===========================================================
 
